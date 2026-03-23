@@ -8,6 +8,7 @@ import AboutSection from "@/components/sections/about";
 import SkillsSection from "@/components/sections/skills";
 import CertificationsSection from "@/components/sections/certifications";
 import ProjectsSection from "@/components/sections/projects";
+import EducationSection from "@/components/sections/education";
 import LeetCodeSection from "@/components/sections/leetcode";
 import ContactSection from "@/components/sections/contact";
 import HeroSection from "@/components/sections/hero";
@@ -22,6 +23,7 @@ function MainPage() {
         <SkillsSection />
         <CertificationsSection />
         <ProjectsSection />
+        <EducationSection />
         <LeetCodeSection />
         <ContactSection />
       </main>

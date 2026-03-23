@@ -22,6 +22,11 @@ const links: Link[] = [
     thumbnail: '/assets/nav-link-previews/projects.png'
   },
   {
+    title: 'Education',
+    href: '/#education',
+    thumbnail: '/assets/nav-link-previews/about.png'
+  },
+  {
     title: 'LeetCode',
     href: '/#leetcode',
     thumbnail: '/assets/nav-link-previews/leetcode.png'

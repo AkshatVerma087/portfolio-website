@@ -4,6 +4,7 @@ export type Section =
   | "skills"
   | "certifications"
   | "projects"
+  | "education"
   | "leetcode"
   | "contact";
 
@@ -97,6 +98,26 @@ export const STATES = {
         x: Math.PI,
         y: Math.PI / 3,
         z: Math.PI,
+      },
+    },
+  },
+  education: {
+    desktop: {
+      scale: { x: 0.24, y: 0.24, z: 0.24 },
+      position: { x: -10, y: -20, z: 0 },
+      rotation: {
+        x: Math.PI / 10,
+        y: Math.PI / 5,
+        z: 0,
+      },
+    },
+    mobile: {
+      scale: { x: 0.28, y: 0.28, z: 0.28 },
+      position: { x: 0, y: 130, z: 0 },
+      rotation: {
+        x: Math.PI / 8,
+        y: Math.PI / 3.5,
+        z: 0,
       },
     },
   },

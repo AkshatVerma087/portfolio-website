@@ -151,7 +151,8 @@ const AnimatedBackground = () => {
       "top 65%"
     );
     createSectionTimeline("#projects", "projects", "certifications", "top 70%");
-    createSectionTimeline("#leetcode", "leetcode", "projects", "top 50%");
+    createSectionTimeline("#education", "education", "projects", "top 50%");
+    createSectionTimeline("#leetcode", "leetcode", "education", "top 50%");
     createSectionTimeline("#contact", "contact", "leetcode", "top 30%");
   };
 

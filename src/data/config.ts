@@ -73,6 +73,30 @@ const config = {
     },
   ],
 
+  education: [
+    {
+      institute: "Lovely Professional University",
+      location: "Phagwara, Punjab",
+      degree: "Bachelor of Technology - Computer Science and Engineering",
+      period: "Aug 2023 - Present",
+      details: ["CGPA: 8.04"],
+    },
+    {
+      institute: "Greenway Public School",
+      location: "Roorkee, Uttarakhand",
+      degree: "Intermediate",
+      period: "Mar 2022 - May 2023",
+      details: ["PCM", "Percentage: 85"],
+    },
+    {
+      institute: "Greenway Public School",
+      location: "Roorkee, Uttarakhand",
+      degree: "Matriculation",
+      period: "Mar 2020 - May 2021",
+      details: ["Percentage: 83"],
+    },
+  ],
+
   leetcode: {
     username: "akshat_verma087",
   },
