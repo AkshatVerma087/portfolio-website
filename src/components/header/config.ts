@@ -17,6 +17,11 @@ const links: Link[] = [
     thumbnail: '/assets/nav-link-previews/tech-stack.png'
   },
   {
+    title: 'Experience',
+    href: '/#experience',
+    thumbnail: '/assets/nav-link-previews/about.png'
+  },
+  {
     title: 'Projects',
     href: '/#projects',
     thumbnail: '/assets/nav-link-previews/projects.png'
@@ -32,9 +37,9 @@ const links: Link[] = [
     thumbnail: '/assets/nav-link-previews/leetcode.png'
   },
   {
-    title: 'Certifications',
-    href: '/#certifications',
-    thumbnail: '/assets/nav-link-previews/certifications.png'
+    title: 'Coding Stats',
+    href: '/#coding-stats',
+    thumbnail: '/assets/nav-link-previews/leetcode.png'
   },
   // {
   //   title: 'Skills',
