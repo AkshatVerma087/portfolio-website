@@ -74,14 +74,14 @@ const ProjectContents = ({ project }: { project: Project }) => {
         {project.title}
       </h4>
       <div className="flex flex-col md:flex-row md:justify-evenly max-w-screen overflow-hidden md:overflow-visible">
-        <div className="flex flex-row md:flex-col-reverse justify-center items-center gap-2 text-3xl mb-8">
-          <p className="text-sm mt-1 text-neutral-600 dark:text-neutral-500">
-            Frontend
-          </p>
-          {project.skills.frontend?.length > 0 && (
+        {project.skills.frontend?.length > 0 && (
+          <div className="flex flex-row md:flex-col-reverse justify-center items-center gap-2 text-3xl mb-8">
+            <p className="text-sm mt-1 text-neutral-600 dark:text-neutral-500">
+              Frontend
+            </p>
             <FloatingDock items={project.skills.frontend} />
-          )}
-        </div>
+          </div>
+        )}
         {project.skills.backend?.length > 0 && (
           <div className="flex flex-row md:flex-col-reverse justify-center items-center gap-2 text-3xl mb-8">
             <p className="text-sm mt-1 text-neutral-600 dark:text-neutral-500">
@@ -98,9 +98,9 @@ const ProjectContents = ({ project }: { project: Project }) => {
         <button className="px-2 py-1 bg-gray-200 text-black dark:bg-black dark:border-black dark:text-white border border-gray-300 rounded-md text-sm w-28">
           Cancel
         </button>
-        <Link href={project.live} target="_blank">
+        <Link href={project.github || project.live} target="_blank">
           <button className="bg-black text-white dark:bg-white dark:text-black text-sm px-2 py-1 rounded-md border border-black w-28">
-            Visit
+            View code
           </button>
         </Link>
       </div>
@@ -120,7 +120,7 @@ const ProjectContents = ({ project }: { project: Project }) => {
           {(project.repoHighlights ?? []).length > 0 && (
             <div className="mt-4">
               <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
-                Key Features (from repo docs)
+                Key Features
               </p>
               <ul className="mt-2 space-y-2 text-sm text-zinc-700 dark:text-zinc-300">
                 {(project.repoHighlights ?? []).map((item) => (
@@ -136,7 +136,7 @@ const ProjectContents = ({ project }: { project: Project }) => {
           {(project.repoStack ?? []).length > 0 && (
             <div className="mt-4">
               <p className="text-xs font-semibold uppercase tracking-wide text-zinc-500 dark:text-zinc-400">
-                Tech Stack (from GitHub)
+                Tech Stack
               </p>
               <div className="mt-2 flex flex-wrap gap-2">
                 {(project.repoStack ?? []).map((stackItem) => (
