@@ -5,7 +5,6 @@ import { Card, CardContent, CardHeader, CardTitle } from "../ui/card";
 import {
   SiCplusplus,
   SiCss3,
-  SiDjango,
   SiExpress,
   SiGit,
   SiGithub,
@@ -20,8 +19,18 @@ import {
   SiReact,
   SiTailwindcss,
   SiTypescript,
+  SiPostgresql,
+  SiRedis,
+  SiDocker,
+  SiGithubactions,
+  SiJest,
+  SiZod,
+  SiPrisma,
+  SiSocketdotio,
+  SiLangchain,
+  SiJsonwebtokens,
 } from "react-icons/si";
-import { FaJava } from "react-icons/fa6";
+import { FaJava, FaAws, FaDatabase, FaServer } from "react-icons/fa6";
 import { VscCode } from "react-icons/vsc";
 import type { IconType } from "react-icons";
 
@@ -35,7 +44,19 @@ const techIconMap: Record<string, IconType> = {
   "Next.js": SiNextdotjs,
   "Node.js": SiNodedotjs,
   "Express.js": SiExpress,
-  Django: SiDjango,
+  SQL: FaDatabase,
+  "REST APIs": FaServer,
+  JWT: SiJsonwebtokens,
+  Zod: SiZod,
+  Prisma: SiPrisma,
+  "Socket.IO": SiSocketdotio,
+  LangGraph: SiLangchain,
+  PostgreSQL: SiPostgresql,
+  Redis: SiRedis,
+  Docker: SiDocker,
+  "GitHub Actions": SiGithubactions,
+  AWS: FaAws,
+  Jest: SiJest,
   HTML: SiHtml5,
   CSS: SiCss3,
   "Tailwind CSS": SiTailwindcss,
@@ -53,7 +74,7 @@ const AboutSection = () => {
       <SectionHeader
         id="about"
         title="About"
-        desc="A quick snapshot of who I am and what I build."
+        desc="Final-year B.Tech CSE at LPU, building backends and AI products."
       />
       <Card className="bg-white/70 dark:bg-black/70 backdrop-blur-sm border-muted">
         <CardHeader>

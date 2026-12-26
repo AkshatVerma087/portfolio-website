@@ -145,7 +145,7 @@ const AnimatedBackground = () => {
     createSectionTimeline("#about", "about", "hero");
     createSectionTimeline("#skills", "skills", "about");
     createSectionTimeline(
-      "#certifications",
+      "#experience",
       "certifications",
       "skills",
       "top 65%"
