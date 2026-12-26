@@ -6,7 +6,8 @@ import { cn } from "@/lib/utils";
 import AnimatedBackground from "@/components/animated-background";
 import AboutSection from "@/components/sections/about";
 import SkillsSection from "@/components/sections/skills";
-import CertificationsSection from "@/components/sections/certifications";
+import ExperienceSection from "@/components/sections/experience";
+import CodingStatsSection from "@/components/sections/coding-stats";
 import ProjectsSection from "@/components/sections/projects";
 import EducationSection from "@/components/sections/education";
 import LeetCodeSection from "@/components/sections/leetcode";
@@ -21,10 +22,11 @@ function MainPage() {
         <HeroSection />
         <AboutSection />
         <SkillsSection />
-        <CertificationsSection />
+        <ExperienceSection />
         <ProjectsSection />
         <EducationSection />
         <LeetCodeSection />
+        <CodingStatsSection />
         <ContactSection />
       </main>
     </SmoothScroll>
